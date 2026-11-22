@@ -37,9 +37,15 @@ My method is surface-first. I map the complete attack surface before testing any
 
 ### Public record
 
-- **Published advisories (credited reporter):**
-  - [GHSA-6qf8-mhpm-jqf6](https://github.com/priors-agents/priors/security/advisories/GHSA-6qf8-mhpm-jqf6) — AutoRepay plan misdirection, Priors (Robinhood Chain)
-  - [GHSA-pr4v-mc2c-995x](https://github.com/priors-agents/priors/security/advisories/GHSA-pr4v-mc2c-995x) — x402 double-signing on retry, @priors/agentkit
+- **Priors (Robinhood Chain) — 5 of 5 filed reports validated by the vendor, bounties paid in USDG:**
+  - [GHSA-6qf8-mhpm-jqf6](https://github.com/priors-agents/priors/security/advisories/GHSA-6qf8-mhpm-jqf6) — AutoRepay plan misdirection — Medium, paid
+  - [GHSA-pr4v-mc2c-995x](https://github.com/priors-agents/priors/security/advisories/GHSA-pr4v-mc2c-995x) — x402 double-signing on retry, @priors/agentkit — Medium, paid
+  - [GHSA-98wp-7ghc-6f3w](https://github.com/priors-agents/priors/security/advisories/GHSA-98wp-7ghc-6f3w) — `line_send` broadcasts without verifying the offer signature, @priors/mcp — Medium, $50 USDG bounty
+  - [GHSA-8pvh-wx87-mf7x](https://github.com/priors-agents/priors/security/advisories/GHSA-8pvh-wx87-mf7x) — payment cap read from message body, plugin-elizaos — Low, published; fixed in 0.3.2
+  - [GHSA-f65r-wprp-x48q](https://github.com/priors-agents/priors/security/advisories/GHSA-f65r-wprp-x48q) — parser masking bypass in the same payment-cap family — Low
+- **Ticko (perpetuals exchange) — report validated and rewarded, November 2026:** price-match bypass (check 13161) — 100 USDT bounty awarded, plus the Ticko Paladin researcher role
+- **Blazecoin — 5 reports validated, 2,000 BLZ paid:** credited as Hrydarie in the Core 2.1.2 release notes
+- **Recoup — [GHSA-jphp-xggr-5948](https://github.com/thedelph/recoup-contracts/security/advisories/GHSA-jphp-xggr-5948) validated Low:** `depositBonds` custody shortfall, added to the vendor's KNOWN_RISKS.md
 - **Platforms:** HackerOne · Bugcrowd · YesWeHack · HackenProof — identity-verified accounts
 - **Self-hosted programmes:** direct engagements under each project's own SECURITY.md; reports are private by default and disclosed only in coordination with the vendor
 
