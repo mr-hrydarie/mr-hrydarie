@@ -37,6 +37,8 @@ My method is surface-first. I map the complete attack surface before testing any
 
 ### Public record
 
+- **Open-source security contributions — 45+ GitHub Security Advisories filed through private vulnerability reporting** across widely used open-source projects (Osmosis, Abelian/pqabelian, DCP-AI, Zama, Nosana, Priors, Recoup), each with a working proof of concept and maintainer-reproducible steps. Index and methodology: [oss-security-research](https://github.com/mr-hrydarie/oss-security-research)
+- **Osmosis (Cosmos SDK) — [GHSA-8xph-f2w2-wp39](https://github.com/osmosis-labs/osmosis/security/advisories/GHSA-8xph-f2w2-wp39) validated by the maintainers, December 2026:** incentives per-lock reward receiver issue, accepted as a valid finding and the fix merged for the next network upgrade
 - **Priors (Robinhood Chain) — 5 of 5 filed reports validated by the vendor, bounties paid in USDG:**
   - [GHSA-6qf8-mhpm-jqf6](https://github.com/priors-agents/priors/security/advisories/GHSA-6qf8-mhpm-jqf6) — AutoRepay plan misdirection — Medium, paid
   - [GHSA-pr4v-mc2c-995x](https://github.com/priors-agents/priors/security/advisories/GHSA-pr4v-mc2c-995x) — x402 double-signing on retry, @priors/agentkit — Medium, paid
