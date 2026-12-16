@@ -3,7 +3,7 @@
 <h1 align="center">mr-hrydarie</h1>
 
 <p align="center">
-  <b>Security Researcher — Smart Contract &amp; Web Application Security</b>
+  <b>Security Researcher — Smart Contract, Web Application &amp; Open Source Security</b>
 </p>
 
 <p align="center">
@@ -16,6 +16,7 @@
   <img src="https://img.shields.io/badge/Solana%20%2F%20Anchor-program%20security-1f6feb?style=flat-square" alt="Solana / Anchor" />
   <img src="https://img.shields.io/badge/Soroban%20%2F%20Rust-Stellar%20contracts-1f6feb?style=flat-square" alt="Soroban / Rust" />
   <img src="https://img.shields.io/badge/API%20%26%20Web-application%20security-1f6feb?style=flat-square" alt="API and Web" />
+  <img src="https://img.shields.io/badge/C%20%2F%20C%2B%2B-memory%20safety%20patching-1f6feb?style=flat-square" alt="C / C++ memory safety" />
 </p>
 
 <p align="center"><img src="assets/terminal.svg" width="100%" alt="terminal session" /></p>
@@ -34,9 +35,11 @@ My method is surface-first. I map the complete attack surface before testing any
 - **Accounting & invariant breaks** — share-price and oracle manipulation, solvency drift, cap/rate-limit accounting flaws, reward and fee miscalculation
 - **Authorization & trust boundaries** — missing or mis-scoped access control, IDOR, API-key and agent-key scope excess, session and signature replay
 - **Web & API security** — cross-account data exposure, unauthenticated read layers, webhook and payment-flow trust, business-logic abuse
+- **Open-source security patching** — C/C++ memory safety in widely deployed libraries (DNS resolvers, data parsers, media codecs); fixes validated by fuzzing and merged upstream through Google's Patch Rewards Program
 
 ### Public record
 
+- **c-ares (Google Patch Rewards Program, Tier 1) — upstream contributor, 2 security patches merged December 2026:** [PR #1489](https://github.com/c-ares/c-ares/pull/1489) — FD_SETSIZE overflow in `ares_fds()` (memory safety); [PR #1507](https://github.com/c-ares/c-ares/pull/1507) — hosts-file change detection fix. Further c-ares patches under maintainer review ([#1506](https://github.com/c-ares/c-ares/pull/1506), [#1515](https://github.com/c-ares/c-ares/pull/1515)), alongside security patches in review at OpenEXR, libjxl, nsjail, libgit2, jansson, zstd and TF-PSA-Crypto
 - **Open-source security contributions — 45+ GitHub Security Advisories filed through private vulnerability reporting** across widely used open-source projects (Osmosis, Abelian/pqabelian, DCP-AI, Zama, Nosana, Priors, Recoup), each with a working proof of concept and maintainer-reproducible steps. Index and methodology: [oss-security-research](https://github.com/mr-hrydarie/oss-security-research)
 - **Osmosis (Cosmos SDK) — [GHSA-8xph-f2w2-wp39](https://github.com/osmosis-labs/osmosis/security/advisories/GHSA-8xph-f2w2-wp39) validated by the maintainers, December 2026:** incentives per-lock reward receiver issue, accepted as a valid finding and the fix merged for the next network upgrade
 - **Priors (Robinhood Chain) — 5 of 5 filed reports validated by the vendor, bounties paid in USDG:**
@@ -60,6 +63,7 @@ My method is surface-first. I map the complete attack surface before testing any
 ### Tooling
 
 <p>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
   <img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity" />
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
